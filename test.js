@@ -31,3 +31,6 @@ test("returns 'Invalid Month' for 13", () => {
 test("returns 'Invalid Month' for 0", () => {
   assert.equal(getMonthName(0), "Invalid Month");
 });
+test("returns 'Invalid Month' for negative numbers", () => {
+  assert.equal(getMonthName(-3), "Invalid Month");
+});

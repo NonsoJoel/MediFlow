@@ -13,3 +13,5 @@ module.exports = getMonthName;
 console.log(getMonthName(1));
 console.log(getMonthName(5));
 console.log(getMonthName(13));
+console.log(getMonthName(0));
+
